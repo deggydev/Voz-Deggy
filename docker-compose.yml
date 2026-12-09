@@ -1,0 +1,19 @@
+services:
+  voz:
+    build: ./docker
+    image: voz-deggy:cpu
+    volumes:
+      - ./:/proyecto
+    environment:
+      MODELO: ${MODELO:-Qwen/Qwen3-TTS-12Hz-0.6B-Base}
+    command: python scripts/generar.py
+
+  # Conversión de voz (Seed-VC) y separación de voz (Demucs).
+  # Los pesos de Seed-VC se guardan en modelos/seedvc (montado como /seed-vc/checkpoints).
+  vc:
+    build: ./docker/vc
+    image: voz-deggy:vc
+    volumes:
+      - ./:/proyecto
+      - ./modelos/seedvc:/seed-vc/checkpoints
+    command: python scripts/convertir_vc.py

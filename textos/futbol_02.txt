@@ -1,0 +1,10 @@
+[calma] Minuto ochenta y nueve, amigos, el partido sigue empatado y la gente ya no aguanta más, ¿ya?
+[jugada] Recupera Quispe en el medio... toca para Ramírez, Ramírez de primera para Torres...
+[jugada] Torres por la derecha, la pisa, la cambia de pie, vuelve al medio, ¡toque, toque, toque!
+[jugada] Abre a la izquierda para Paredes, Paredes de taquito, ¡qué jugada, por Dios, qué jugada!
+[jugada] Encara Quispe, finta para un lado, finta para el otro, ¡lo deja sentado al central!
+[jugada] Queda solo frente al arquero, levanta la cabeza, amaga... ¡y la pica!
+[grito] ¡Goooooooooool! ¡Gol, gol, gol, gol, goooooooool!
+[grito] ¡Golazo de Quispe! ¡Golazo, golazo, golazo de Los Andes!
+[jugada] ¡Qué cosa más linda, señores! ¡Toque, toque, toque, y a cobrar!
+[calma] Mmm... qué les puedo decir, amigos, o sea... esto es fútbol, esto es pasión, ¿no?

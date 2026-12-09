@@ -1,0 +1,18 @@
+# Tu voz y los audios de terceros NO van al repo (es público): se pasan con el ZIP de datos.
+grabaciones/
+dataset/
+salida/
+*.wav
+*.mp3
+*.m4a
+*.zip
+
+# Pesos de los modelos: se vuelven a bajar solos (unos 7 GB).
+modelos/
+
+# Entornos de Python
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+*.log

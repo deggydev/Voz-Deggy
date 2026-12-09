@@ -1,0 +1,2 @@
+# Entorno local (.venv) para transcribir y buscar goles con Whisper. Lo demás corre en Docker.
+faster-whisper==1.2.1

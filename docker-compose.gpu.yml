@@ -1,0 +1,21 @@
+# Para la laptop con NVIDIA. Se usa junto con docker-compose.yml:
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml build
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml run --rm voz
+# TORCH: cu128 sirve para todas las RTX (también la serie 50).
+# Seed-VC usa torch 2.4.0, que llega hasta cu124 y NO sirve en la serie RTX 50.
+services:
+  voz:
+    build:
+      context: ./docker
+      args:
+        TORCH: cu128
+    image: voz-deggy:gpu
+    gpus: all
+
+  vc:
+    build:
+      context: ./docker/vc
+      args:
+        TORCH: cu124
+    image: voz-deggy:vc-gpu
+    gpus: all
